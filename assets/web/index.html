@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Orbital</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #020308; overflow: hidden; -webkit-user-select: none; user-select: none; -webkit-tap-highlight-color: transparent; }
+  canvas { display: block; width: 100vw; height: 100vh; touch-action: none; }
+  #labels { position: fixed; inset: 0; pointer-events: none; font: 500 11px/1 -apple-system, "SF Pro Text", Roboto, sans-serif; letter-spacing: 0.14em; text-transform: uppercase; }
+  .label { position: absolute; left: 0; top: 0; color: rgba(225, 236, 255, 0.9); text-shadow: 0 1px 6px rgba(0, 0, 0, 0.9); white-space: nowrap; opacity: 0; transition: opacity 200ms ease; will-change: transform; }
+  .label.moon { font-size: 9px; color: rgba(190, 205, 230, 0.8); }
+  .label.sel { color: #8fe6ff; }
+</style>
+</head>
+<body>
+<div id="labels"></div>
+<script src="orbital.js"></script>
+</body>
+</html>
