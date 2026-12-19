@@ -26,7 +26,7 @@
 | **Ads** | None (Google Play: "Contains ads" = **No**) |
 | **Data collection** | None (App Privacy: "Data Not Collected"; Play Data safety: no data collected or shared) |
 | **Privacy policy** | https://sameer348.github.io/ORBITAL-3D-SPACE-EXPLORER/ |
-| **Support email** | jaanzunair18@gmail.com |
+| **Support email** | poojaenterprisesgames@gmail.com |
 | **Bundle ID / package** | `com.orbitalspace.orbital` |
 | **Availability** | All countries **except China mainland** |
 
@@ -119,7 +119,7 @@ First release: live 3D solar system, planet close-ups, gravity sandbox, system c
 ## Privacy
 
 Orbital collects **no data**. There are no ads, no analytics, no accounts and no network access. Settings and saved systems stay on the device.
-Full policy: **https://sameer348.github.io/ORBITAL-3D-SPACE-EXPLORER/** · Contact: jaanzunair18@gmail.com
+Full policy: **https://sameer348.github.io/ORBITAL-3D-SPACE-EXPLORER/** · Contact: poojaenterprisesgames@gmail.com
 
 ---
 
